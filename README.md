@@ -1,0 +1,3 @@
+# Actividad de apropiacion - Encapsulamiento y validaciones en PHP.
+
+En esta actividad se desarrolló la clase Producto para el proyecto House Technology, aplicando los conceptos básicos de la Programación Orientada a Objetos. Se configuraron datos privados para proteger la información, un constructor para inicializar los atributos y funciones de consulta y actualización *(Getters y Setters)*. Además, se incluyeron validaciones simples para asegurar que el nombre no quede en blanco, que el precio sea positivo y que el inventario no tenga números negativos. Finalmente, en el archivo *index.php* se creó un producto para probar estas reglas y confirmar que los datos se muestren correctamente.

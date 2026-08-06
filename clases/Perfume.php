@@ -2,13 +2,13 @@
 
 class Perfume 
 {
-    // 1 y 2. Atributos privados (Encapsulamiento)
+    
     private string $nombre;
     private float $precio;
     private int $stock;
     private int $mililitros;
 
-    // 3. Constructor
+    
     public function __construct(string $nombre, float $precio, int $stock, int $mililitros)
     {
         $this->setNombre($nombre);
@@ -17,9 +17,7 @@ class Perfume
         $this->setMililitros($mililitros);
     }
 
-    // 4 y 5. Getters, Setters y REGLAS DE VALIDACIÓN
 
-    // --- NOMBRE ---
     public function getNombre(): string {
         return $this->nombre;
     }
@@ -34,7 +32,7 @@ class Perfume
         }
     }
 
-    // --- PRECIO ---
+
     public function getPrecio(): float {
         return $this->precio;
     }
@@ -49,7 +47,7 @@ class Perfume
         }
     }
 
-    // --- STOCK ---
+  
     public function getStock(): int {
         return $this->stock;
     }
@@ -64,7 +62,6 @@ class Perfume
         }
     }
 
-    // --- MILILITROS ---
     public function getMililitros(): int {
         return $this->mililitros;
     }
